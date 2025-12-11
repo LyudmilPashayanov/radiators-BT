@@ -1,0 +1,298 @@
+fileFormatVersion: 2
+guid: 93f8d96011d712147bdee7b9662c4420
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Black_Metal
+    second: {fileID: 2100000, guid: 2b5259a82be0beb45b62b23d0127685a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Blue_Paint
+    second: {fileID: 2100000, guid: e123c8bf1f122c3449a8174845cb5293, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Blue_Pipe
+    second: {fileID: 2100000, guid: 38719f62ecaf5ac41b7153da91140bb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Dark_Gray_Metal
+    second: {fileID: 2100000, guid: 3fc8dcda2a5caaa4caef274f9406c810, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_DoorHandles
+    second: {fileID: 2100000, guid: 3faea1dd00ec3f8499ed1cb08a76eeef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Glass
+    second: {fileID: 2100000, guid: f7840f4443ae64446a7c7513cd089155, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Gray_Concrete
+    second: {fileID: 2100000, guid: 65f67c731b5678348b81aafca9d7ff00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Light_Gray_Paint
+    second: {fileID: 2100000, guid: ba717715cd73e9245b0d6f48bcc40c14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Light_Orange
+    second: {fileID: 2100000, guid: 16bd7b46b2e748d4b9b841cb39eeefad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_MainDoor
+    second: {fileID: 2100000, guid: 7f1507ad624d258439cbb76fc253f6fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Red_Pipe
+    second: {fileID: 2100000, guid: 2c509ba356c3e274b93e23e4113e31e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Tiles_01
+    second: {fileID: 2100000, guid: cff7ce51a61eec54ebc40f9d6affa35a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Tiles_02
+    second: {fileID: 2100000, guid: 77c6a615a7ff02541b281d886f69ab28, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Tiles_03
+    second: {fileID: 2100000, guid: 2f7893712daef2b4fa639edffdae5862, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Tiles_04
+    second: {fileID: 2100000, guid: 19f29a7decdbfb34c991ffb7c5b83337, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_White_Brick
+    second: {fileID: 2100000, guid: 9644da16a821c104589ec478757c6731, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_White_Concrete
+    second: {fileID: 2100000, guid: dfe6768ccb259ad49a7b6f224ebbd528, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_White_Noise
+    second: {fileID: 2100000, guid: a42c04edf0bdb7b48a706c4743b05286, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Windows_Frames
+    second: {fileID: 2100000, guid: 104dc23e7c67c82489317aa388fc0289, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Wood_Floor
+    second: {fileID: 2100000, guid: 85900106c09ce3b408f2736e2c903afe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Wood_Planks
+    second: {fileID: 2100000, guid: 798a742e14f04714cbf1335eaa6db580, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MT_T_Yellow_Paint
+    second: {fileID: 2100000, guid: 0edc89337a80db94ca66ae10d6306c78, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_BrickSeed_Color
+    second: {fileID: 2800000, guid: e293fa1ddb74b5e4f8fd46de5c06d16d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_BrickSeed_Roughness
+    second: {fileID: 2800000, guid: 005293434296aed4ba5305627ba83507, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_LightWoodFloor_Color
+    second: {fileID: 2800000, guid: c70836ea3b27941408c7365c49151b11, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_LightWoodFloor_Roughness
+    second: {fileID: 2800000, guid: 5c4548a45168baf4ebd4502676f707f1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Color_01
+    second: {fileID: 2800000, guid: c7861125cbb27ef43bebff589d0c0e24, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Color_02
+    second: {fileID: 2800000, guid: da2b2fa8154fc7c43bde7d0e8c1e55c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Color_03
+    second: {fileID: 2800000, guid: 0554143c1a11250449c566fa159ae772, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Norm_01
+    second: {fileID: 2800000, guid: 72680955beeb4054e87cace08578a3fb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Norm_02
+    second: {fileID: 2800000, guid: 2006f50dde85dfa4db7dc810ed85392f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Norm_03
+    second: {fileID: 2800000, guid: 2efc594b652071e4095a1800d455aa9b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Roughness_01
+    second: {fileID: 2800000, guid: 8ffd2c122569c0f41878f66345021dea, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Roughness_02
+    second: {fileID: 2800000, guid: 04e46ab0ec40bb042a16cdb02787ffcf, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_Tiles_Roughness_03
+    second: {fileID: 2800000, guid: bedfc56dac8d8f04ab6de079c44236ae, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_WoodenPlank_Color
+    second: {fileID: 2800000, guid: f7aa71cacf8192340be7a3ca16171a27, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_WoodenPlank_Norm
+    second: {fileID: 2800000, guid: 6ce861e78136cae43a6adb675d9c26cc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: TX_T_WoodenPlank_Roughness
+    second: {fileID: 2800000, guid: 7562985f9858bc74caf1e97b33f8132f, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

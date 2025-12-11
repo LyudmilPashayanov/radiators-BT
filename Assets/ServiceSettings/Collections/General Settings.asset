@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63919d8da69bddd45a17ee8cc6091ae7, type: 3}
+  m_Name: General Settings
+  m_EditorClassIdentifier: 
+  SettingItemLinks:
+  - SettingItem: {fileID: 11400000, guid: a6acf144bbee4554aaa1a7ac2e7b4735, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 94eddf27164bb9a4484b73f4c4b3d61b, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: f781307a79f397a469d69541ba26ada7, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: f39bb28009e44f0479f2062c9c995885, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 0fb66af70a0d2394fb91069886763cfd, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 17e96d735f7451348833493fee672433, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 0cf22d08786b94d478ab16b9078db355, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: e95cd58f42eb74b4d80f6742364de8ce, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: cb6858ffe3d856a4487318af831ba1b7, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 39f1442428fc35a4fa9ac31d8a3b139f, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: c67a7da72241e9f4fbe3cc6761a2df8e, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 3eb3003321e84b044854f7d4033b4a78, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 2b479942109194e4585f49fb5322ff04, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: c335eeb5861179544adb76b3776a14a6, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 26acbf19ced31814b80a2f43a665c799, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 4ba7788376173f64fbc2a346fff4bc7d, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: b58e834217408be4bb22c3476aa4f4bb, type: 2}
+    FoldedOut: 0

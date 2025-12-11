@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce2c2e9cd67ea0346a9a48153dfff699, type: 3}
+  m_Name: HeatingSystemSettings.HeatingSystemServiceSettings
+  m_EditorClassIdentifier: 
+  StaticallyBalancedRadiatorTemplate:
+    UpperLeftPart: {fileID: 21533447061770365, guid: fc1fc866fccd3004eadce1c2fb941c05,
+      type: 3}
+    UpperRightPart: {fileID: 0}
+    LowerLeftPart: {fileID: 0}
+    LowerRightPart: {fileID: 21533447061770365, guid: 79ea6398e51f71145aa35945ad086c44,
+      type: 3}
+  DynamicallyBalancedRadiatorTemplate:
+    UpperLeftPart: {fileID: 21533447061770365, guid: 730beedcb88f68548a59a67636c55f13,
+      type: 3}
+    UpperRightPart: {fileID: 0}
+    LowerLeftPart: {fileID: 0}
+    LowerRightPart: {fileID: 21533447061770365, guid: 79ea6398e51f71145aa35945ad086c44,
+      type: 3}
+  DynamicRadiatorParts:
+  - {fileID: 21533447061770365, guid: 730beedcb88f68548a59a67636c55f13, type: 3}
+  StaticRadiatorParts:
+  - {fileID: 21533447061770365, guid: 79ea6398e51f71145aa35945ad086c44, type: 3}
+  - {fileID: 21533447061770365, guid: fc1fc866fccd3004eadce1c2fb941c05, type: 3}
+  HybridRadiatorParts: []
+  TemperatureGradient:
+    serializedVersion: 2
+    key0: {r: 0, g: 0.7748368, b: 1, a: 1}
+    key1: {r: 0, g: 0.6698113, b: 0.016011387, a: 1}
+    key2: {r: 0.8018868, g: 0.7128648, b: 0.011347434, a: 0}
+    key3: {r: 1, g: 0.5481836, b: 0, a: 0}
+    key4: {r: 1, g: 0, b: 0, a: 0}
+    key5: {r: 0, g: 0, b: 0, a: 0}
+    key6: {r: 0, g: 0, b: 0, a: 0}
+    key7: {r: 0, g: 0, b: 0, a: 0}
+    ctime0: 0
+    ctime1: 32768
+    ctime2: 45104
+    ctime3: 55705
+    ctime4: 65535
+    ctime5: 0
+    ctime6: 0
+    ctime7: 0
+    atime0: 0
+    atime1: 65535
+    atime2: 0
+    atime3: 0
+    atime4: 0
+    atime5: 0
+    atime6: 0
+    atime7: 0
+    m_Mode: 0
+    m_ColorSpace: -1
+    m_NumColorKeys: 5
+    m_NumAlphaKeys: 2

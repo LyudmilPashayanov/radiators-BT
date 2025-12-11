@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a9b217d7d9696046b64e7a63d45812d, type: 3}
+  m_Name: CustomInGameMenuServiceSetting
+  m_EditorClassIdentifier: 
+  SettingItemLinks: []
+  ColorThemes:
+  - ActiveTheme: 0
+    ThemeName: Default
+    PrimaryColor: {r: 1, g: 1, b: 1, a: 1}
+    SecondaryColor: {r: 0.27058825, g: 0.7137255, b: 0.61960787, a: 1}
+    TertiaryColor: {r: 1, g: 1, b: 1, a: 1}
+    QuaternaryColor: {r: 0, g: 0, b: 0, a: 1}
+    NonDemoLessonTextColor: {r: 195, g: 194, b: 194, a: 255}
+    NonDemoLessonHeaderColor: {r: 140, g: 140, b: 140, a: 255}
+    NonDemoLessonChapterBackgroundColor: {r: 195, g: 194, b: 255, a: 255}
+    QuinaryColor: {r: 0, g: 0, b: 0, a: 1}
+    BackgroundImage: {fileID: 21300000, guid: 3a9d80df21ab90841b53d007fea26f5c, type: 3}
+    BackGroundImageType: 2
+    LoginLogo: {fileID: 21300000, guid: 6ff9cf78828a76b4187675d35cc14615, type: 3}
+    TopLeftLogo: {fileID: 21300000, guid: 15dc174be1aaf3045ba08a7d4611fdd0, type: 3}
+    ActiveHeaderButtons:
+      BackToMenuButton: 1
+      LanguageButton: 1
+      DownloadsButton: 1
+      ProfileButton: 1
+      LogOutButton: 1
+    Fonts:
+      Normal: {fileID: 12800000, guid: 635493367a5c66242bc523788639b0e2, type: 3}
+      Bold: {fileID: 12800000, guid: 9f3874ff77b1cd144bdb4d8c3d001a8d, type: 3}
+      Heavy: {fileID: 12800000, guid: 9f3874ff77b1cd144bdb4d8c3d001a8d, type: 3}
+      Italic: {fileID: 12800000, guid: 6cc6846bc9198c44aa14a10b5700e11b, type: 3}
+      Light: {fileID: 12800000, guid: 8496d494c5a715b458a2ed94608edcf0, type: 3}
+  - ActiveTheme: 0
+    ThemeName: DSM
+    PrimaryColor: {r: 1, g: 1, b: 1, a: 1}
+    SecondaryColor: {r: 0.13725491, g: 0.68235296, b: 0.94117653, a: 1}
+    TertiaryColor: {r: 1, g: 1, b: 1, a: 1}
+    QuaternaryColor: {r: 0, g: 0, b: 0, a: 1}
+    NonDemoLessonTextColor: {r: 195, g: 194, b: 194, a: 255}
+    NonDemoLessonHeaderColor: {r: 140, g: 140, b: 140, a: 255}
+    NonDemoLessonChapterBackgroundColor: {r: 195, g: 194, b: 255, a: 255}
+    QuinaryColor: {r: 0, g: 0, b: 0, a: 1}
+    BackgroundImage: {fileID: 21300000, guid: 3a9d80df21ab90841b53d007fea26f5c, type: 3}
+    BackGroundImageType: 2
+    LoginLogo: {fileID: 21300000, guid: f108bf55fe5276a4781da7b17da56df7, type: 3}
+    TopLeftLogo: {fileID: 21300000, guid: f108bf55fe5276a4781da7b17da56df7, type: 3}
+    ActiveHeaderButtons:
+      BackToMenuButton: 1
+      LanguageButton: 1
+      DownloadsButton: 1
+      ProfileButton: 1
+      LogOutButton: 1
+    Fonts:
+      Normal: {fileID: 12800000, guid: 635493367a5c66242bc523788639b0e2, type: 3}
+      Bold: {fileID: 12800000, guid: 9f3874ff77b1cd144bdb4d8c3d001a8d, type: 3}
+      Heavy: {fileID: 12800000, guid: 9f3874ff77b1cd144bdb4d8c3d001a8d, type: 3}
+      Italic: {fileID: 12800000, guid: 6cc6846bc9198c44aa14a10b5700e11b, type: 3}
+      Light: {fileID: 12800000, guid: 8496d494c5a715b458a2ed94608edcf0, type: 3}
+  - ActiveTheme: 1
+    ThemeName: New Backend
+    PrimaryColor: {r: 0.08627451, g: 0.34117648, b: 0.6431373, a: 1}
+    SecondaryColor: {r: 0.9686275, g: 0.9803922, b: 0.98823535, a: 1}
+    TertiaryColor: {r: 0.10196079, g: 0.1254902, b: 0.17254902, a: 1}
+    QuaternaryColor: {r: 0.9686275, g: 0.9803922, b: 0.98823535, a: 1}
+    NonDemoLessonTextColor: {r: 0.7647059, g: 0.7607843, b: 0.7607843, a: 1}
+    NonDemoLessonHeaderColor: {r: 0.54901963, g: 0.54901963, b: 0.54901963, a: 1}
+    NonDemoLessonChapterBackgroundColor: {r: 0.08627451, g: 0.34117648, b: 0.6431373,
+      a: 1}
+    QuinaryColor: {r: 0.9686275, g: 0.9803922, b: 0.98823535, a: 1}
+    BackgroundImage: {fileID: 21300000, guid: 2ee0d5fbfabcc554492efe6a8d1d8e14, type: 3}
+    BackGroundImageType: 3
+    LoginLogo: {fileID: 21300000, guid: f8396a000886f9440b06268ba2344531, type: 3}
+    TopLeftLogo: {fileID: 21300000, guid: e8a8d9d23136d134587bef4f06ce31e5, type: 3}
+    ActiveHeaderButtons:
+      BackToMenuButton: 1
+      LanguageButton: 1
+      DownloadsButton: 1
+      ProfileButton: 1
+      LogOutButton: 1
+    Fonts:
+      Normal: {fileID: 12800000, guid: 91b979e6ecf91184fad6d3d35c464af2, type: 3}
+      Bold: {fileID: 12800000, guid: 9b82f5b236f7785408adb311e91fae5e, type: 3}
+      Heavy: {fileID: 12800000, guid: 9b82f5b236f7785408adb311e91fae5e, type: 3}
+      Italic: {fileID: 12800000, guid: e6ad2e84b393da84796f0317f4205ade, type: 3}
+      Light: {fileID: 12800000, guid: 63bab591f494c974e927346801e516d2, type: 3}

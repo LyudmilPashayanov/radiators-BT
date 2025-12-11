@@ -1,0 +1,1494 @@
+{
+    "SavedCharacters": [
+        {
+            "CharacterName": "Female",
+            "CharacterPrefab": "Female_Combined_HP",
+            "Blendshapes": [
+                {
+                    "propertyName": "mod_jaw_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_width",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_underbite",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_width",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_narrow",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_curve",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip_angle",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_brow_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_brow_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_size",
+                    "stringValue": "",
+                    "floatValue": -1.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_height",
+                    "stringValue": "",
+                    "floatValue": 0.20490717887878419,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_depth",
+                    "stringValue": "",
+                    "floatValue": 0.20490646362304688,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_narrow",
+                    "stringValue": "",
+                    "floatValue": 0.21197271347045899,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_01",
+                    "stringValue": "",
+                    "floatValue": 0.0332954078912735,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_02",
+                    "stringValue": "",
+                    "floatValue": 0.041783712804317477,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_03",
+                    "stringValue": "",
+                    "floatValue": 0.0701976791024208,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_04",
+                    "stringValue": "",
+                    "floatValue": 0.1490030586719513,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_05",
+                    "stringValue": "",
+                    "floatValue": 0.08074761927127838,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_07",
+                    "stringValue": "",
+                    "floatValue": 0.21162618696689607,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_height",
+                    "stringValue": "",
+                    "floatValue": -0.18370932340621949,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_width",
+                    "stringValue": "",
+                    "floatValue": 0.4195234775543213,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_underbite",
+                    "stringValue": "",
+                    "floatValue": -0.3179590106010437,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_size",
+                    "stringValue": "",
+                    "floatValue": 0.28969645500183108,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_width",
+                    "stringValue": "",
+                    "floatValue": 0.34268879890441897,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_01",
+                    "stringValue": "",
+                    "floatValue": 0.030186064541339875,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_02",
+                    "stringValue": "",
+                    "floatValue": 0.06580179184675217,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_03",
+                    "stringValue": "",
+                    "floatValue": 0.04354194179177284,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_09",
+                    "stringValue": "",
+                    "floatValue": 0.03685004264116287,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_06",
+                    "stringValue": "",
+                    "floatValue": 0.12011799961328507,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_07",
+                    "stringValue": "",
+                    "floatValue": 0.3417099118232727,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_08",
+                    "stringValue": "",
+                    "floatValue": 0.11449117213487625,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_depth",
+                    "stringValue": "",
+                    "floatValue": 0.12011802196502686,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_height",
+                    "stringValue": "",
+                    "floatValue": -0.2543668746948242,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_size",
+                    "stringValue": "",
+                    "floatValue": 0.3135371208190918,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_curve",
+                    "stringValue": "",
+                    "floatValue": 0.2684985399246216,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip",
+                    "stringValue": "",
+                    "floatValue": -0.2755647897720337,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip_angle",
+                    "stringValue": "",
+                    "floatValue": -0.5157991647720337,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "HairNames": [
+                "Ponytail_02",
+                "Eyebrows_01"
+            ],
+            "ApparelNames": [
+                "Sweater_Blue",
+                "Jeans_Skinny_Black",
+                "Socks",
+                "Wristwatch"
+            ],
+            "HairColor": [
+                {
+                    "propertyName": "_Hair_Color",
+                    "stringValue": "8B5F2BFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Hair_Color",
+                    "stringValue": "8B5F2BFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "FloatProperties": [
+                {
+                    "propertyName": "_Lipstick_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Skin_Smoothness_Offset",
+                    "stringValue": "",
+                    "floatValue": 0.5,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Freckles",
+                    "stringValue": "",
+                    "floatValue": 0.29322874546051028,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Make_Up_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Wrinkles",
+                    "stringValue": "",
+                    "floatValue": 0.1692315638065338,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Skin_Tint_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "TextureProperties": [
+                {
+                    "propertyName": "_Skin_Texture",
+                    "stringValue": "T_Skin_01",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Make_Up",
+                    "stringValue": "T_Make_Up_01",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "ColorProperties": [
+                {
+                    "propertyName": "_Skin_Tint",
+                    "stringValue": "834141FF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Eye_Color",
+                    "stringValue": "518594FF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Lips_Tint",
+                    "stringValue": "BEBEBEFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ]
+        },
+        {
+            "CharacterName": "Male",
+            "CharacterPrefab": "Male_Combined_HP",
+            "Blendshapes": [
+                {
+                    "propertyName": "mod_jaw_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_width",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_underbite",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_width",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_narrow",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_eyes_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_mouth_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_mouth_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_size",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_curve",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_nose_tip_angle",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_nose_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_brow_height",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_brow_depth",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_01",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_02",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_03",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_04",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_05",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_brow_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": 0,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_height",
+                    "stringValue": "",
+                    "floatValue": 0.24287962913513184,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_jaw_width",
+                    "stringValue": "",
+                    "floatValue": 0.2570112943649292,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_underbite",
+                    "stringValue": "",
+                    "floatValue": -0.34622234106063845,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_size",
+                    "stringValue": "",
+                    "floatValue": -0.1625121831893921,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_chin_width",
+                    "stringValue": "",
+                    "floatValue": 0.32821106910705569,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_01",
+                    "stringValue": "",
+                    "floatValue": 0.13727326691150666,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_02",
+                    "stringValue": "",
+                    "floatValue": 0.11161521077156067,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_03",
+                    "stringValue": "",
+                    "floatValue": 0.16618581116199494,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_04",
+                    "stringValue": "",
+                    "floatValue": 0.10480106621980667,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_05",
+                    "stringValue": "",
+                    "floatValue": 0.1762974113225937,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_06",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_07",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_08",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "shp_face_09",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_size",
+                    "stringValue": "",
+                    "floatValue": -0.47782671451568606,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_height",
+                    "stringValue": "",
+                    "floatValue": -0.007065415382385254,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_depth",
+                    "stringValue": "",
+                    "floatValue": -0.0044217705726623539,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "mod_eyes_narrow",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "HairNames": [
+                "Side_Part_01",
+                "Eyebrows_01"
+            ],
+            "ApparelNames": [
+                "Jacket_01_Green",
+                "Jeans_01_Black",
+                "Sneaker_01_Red",
+                "None"
+            ],
+            "HairColor": [
+                {
+                    "propertyName": "_Hair_Color",
+                    "stringValue": "665A4FFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Hair_Color",
+                    "stringValue": "665A4FFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Hair_Color",
+                    "stringValue": "665A4FFF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "FloatProperties": [
+                {
+                    "propertyName": "_Lipstick_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Skin_Smoothness_Offset",
+                    "stringValue": "",
+                    "floatValue": 0.5,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Freckles",
+                    "stringValue": "",
+                    "floatValue": 0.37413838505744936,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Make_Up_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Wrinkles",
+                    "stringValue": "",
+                    "floatValue": 0.1801765978336334,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Skin_Tint_Alpha",
+                    "stringValue": "",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "TextureProperties": [
+                {
+                    "propertyName": "_Skin_Texture",
+                    "stringValue": "T_Skin_03",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Make_Up",
+                    "stringValue": "T_Flat_White",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ],
+            "ColorProperties": [
+                {
+                    "propertyName": "_Skin_Tint",
+                    "stringValue": "834141FF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Eye_Color",
+                    "stringValue": "6A97A4FF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                },
+                {
+                    "propertyName": "_Lips_Tint",
+                    "stringValue": "BE0000FF",
+                    "floatValue": 0.0,
+                    "materialIndex": -1,
+                    "meshTag": ""
+                }
+            ]
+        }
+    ]
+}

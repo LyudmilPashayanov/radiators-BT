@@ -1,0 +1,8 @@
+﻿<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="../../Styles/Components/SystemSwitcher.uss" />
+
+    <ui:VisualElement class="system-switcher element-container">
+        <SwitcherButton label="[[ui.static_system]]" icon="icon--static" name="StaticSwitcherButton" />
+        <SwitcherButton label="[[ui.dynamic_system]]" icon="icon--dynamic" name="DynamicSwitcherButton" />
+    </ui:VisualElement>
+</ui:UXML>

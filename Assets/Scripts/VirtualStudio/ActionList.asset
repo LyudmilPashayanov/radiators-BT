@@ -1,0 +1,572 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd3257885866a5f4fb48ac161e9200b2, type: 3}
+  m_Name: ActionList
+  m_EditorClassIdentifier: 
+  SynchronizableActions:
+  - Active: 0
+    Action: AddHintAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: AllHintableObjectsFoundNonLinearAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ClickOnObjectTypeAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ClickWorldObjectNameAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.CrossPlatformImageDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.CrossPlatformVideoDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.IsWorldObjectActiveOrInactiveAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Core.AddToDoItemsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Core
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Core.GoToAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Core
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.BTVS.Questionnaire.QuestionnaireAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.BTVS.Questionnaire
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.BTVS.Questionnaire.QuestionnaireAnswerResponseAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.BTVS.Questionnaire
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.BtvsCore.FadeToColorAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.BtvsCore
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.BtvsTts.TestAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.BtvsTts
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.CharacterController.SetupPlayerControllerAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.CharacterController
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Hazards.Distancing.DistanceColliderAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Hazards.Distancing
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ActivateGuiObjectAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ActivateWorldObjectAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.AnimationAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CameraZoomAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ClickableStateAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CloseAllDialogsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CrossPlatformDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CrossPlatformTextToSpeechAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.DestroyWorldObjectAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.DialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.EndLessonAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.FeedbackAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.GuiObjectClickAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.GuiObjectStartBlinkAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.GuiObjectStopBlinkAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.HighLightAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ImageDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.KeyBindAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.NonlinearTimerAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.PerformClickAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ScoreDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.StopUploadedAudioAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.TextToSpeechAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.TimerAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.UploadableAudioAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.UploadableSpeechAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.VideoDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.WorldObjectActiveCheckAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.WorldObjectClickAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.WorldObjectHintAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.WorldObjectVisibleAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: HighlightRandomWorldObjectNonLinearAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: KillSpecificSiblingAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: KillStepAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: LocationAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 1
+    Action: MarkStepAsKillableAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: MuffleAudioAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: PenaltyAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: QuestionaireAction
+    ActionType: Feedback
+    NameSpace: 
+  - Active: 0
+    Action: RestartAllActiveTimersAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: RestartTimerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: SiblingStepsFinishedAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: StartGameTimerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: StartTimerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: StopAllActiveTimersAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: StopTimerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: TimerExpiredAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: WaitForRandomTimeAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.CheckSwitchStateAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.CheckWaterLevelAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ClickListedGUIObjectAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ClickListedWorldObjectAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ControlLightsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.SetSwitchStateAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.SetWaterLevelAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.TeleportPlayerToAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.HologramAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ToggleCameraZoomAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: CheckCabinetDoorStateAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: SetDoorStateAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.CheckPlayerEventAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.RecolorObjectAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.SetLiquidLevelAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.TriggerPlayerEventAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CameraZoomInZoomOutAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CharacterAnimationsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CharacterTextToSpeechAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.CheckSliderPositionAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.DetectPlatformAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.LimitSliderMovementAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.LockSliderAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.MultipleAnimationsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.SetSliderPositionAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.WorldLibrary.General.SetDoorButtonAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.WorldLibrary.General
+  - Active: 0
+    Action: FreezePlayerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: ModifyWorldObjectTransformAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: ToggleWorldObjectColliderAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: UnfreezePlayerAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.BTVS.Questionnaire.AnswerKeywordQuestionnaireAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.BTVS.Questionnaire
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.BTVS.Questionnaire.KeywordQuestionnaireAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.BTVS.Questionnaire
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.BTVS.Questionnaire.KillKeywordQuestionnaireAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.BTVS.Questionnaire
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.EmptyDummyAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.PlayVideoAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.StopVideoAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.LabelAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlock.CharacterController.CharacterRandomWalkingAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlock.CharacterController
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Actions.CameraBlurAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Actions.CinematicPostProcessingAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Actions.FilterPostProcessingAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Actions.GraphicalPostProcessingAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ActivateMultipleWorldObjectsAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ConsoleCommandAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.FloatingLabelAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ToggleGameplayInteractionAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ExcludeObjectsClickAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.HighLightMultipleAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.PerformGUIClickAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: BlueTea.BuildingBlocks.VirtualStudio.SetImageOnGUIObjectAction
+    ActionType: Automated
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 0
+    Action: FlyModeAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: UIClickAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 1
+    Action: OverviewModeAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: UIToggleAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: SetInspectableObjectsClickStateAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: SetRadiatorPartOnRadiatorAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: ToggleGameplayInteractionAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.VirtualStudio.ConfirmDialogAction
+    ActionType: Feedback
+    NameSpace: BlueTea.BuildingBlocks.VirtualStudio
+  - Active: 1
+    Action: CheckRoomTemperatureAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: ClickOnRadiatorPartAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 1
+    Action: SetRoomTemperatureAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: CheckRoomTemperatureResponseAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: HighlightRadiatorPartAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: ShowTemperatureReadingClampAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: AutomaticInventoryAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: BlueTea.BuildingBlocks.Btvs.Actions.ItemInspectionAction
+    ActionType: UserInteractive
+    NameSpace: BlueTea.BuildingBlocks.Btvs.Actions
+  - Active: 0
+    Action: CheckInventoryItemPickedUpAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: CheckInventoryUsageAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: ChooseInventoryItemsAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: InventoryClickAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: PickUpItemAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: ReenableAllInventoryItemsAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 0
+    Action: UserInteractiveInventoryAction
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 0
+    Action: UserInteractiveWorldObjectToInventory
+    ActionType: UserInteractive
+    NameSpace: 
+  - Active: 1
+    Action: SetRadiatorVolumeFlowAction
+    ActionType: Automated
+    NameSpace: 
+  - Active: 1
+    Action: EnableTemperatureLabelsAction
+    ActionType: Automated
+    NameSpace: 
+  Active: 0

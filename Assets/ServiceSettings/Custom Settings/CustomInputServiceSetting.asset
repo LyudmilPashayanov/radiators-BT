@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c51c6132c9a012b4eb22ff7193344209, type: 3}
+  m_Name: CustomInputServiceSetting
+  m_EditorClassIdentifier: 
+  SettingItemLinks: []
+  HideCursor: 0
+  HighlightColor: {r: 0.08627451, g: 0.34117648, b: 0.6431373, a: 1}
+  CfTouchControllerPrefab: {fileID: 11400000, guid: 586f0d7fd479ad2479ddf767b8405a19,
+    type: 3}
+  MaxRayDistance: 100
+  EnableVirtualAnalogueSticks: 1
+  TriggersClickable: 0
+  ClickRayCastArrayLenght: 32
+  ClickLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295

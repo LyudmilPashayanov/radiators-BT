@@ -1,0 +1,64 @@
+﻿.icon {
+    width: 36px;
+    height: 36px;
+}
+
+.icon--large {
+    width: 56px;
+    height: 56px;
+}
+
+.icon--xlarge {
+    width: 128px;
+    height: 128px;
+}
+
+.icon--overview {
+    background-image: resource('Icons/icon_overview');
+}
+
+.icon--living-room {
+    background-image: resource('Icons/icon_livingroom');
+}
+
+.icon--kitchen {
+    background-image: resource('Icons/icon_kitchen');
+}
+
+.icon--dining-room {
+    background-image: resource('Icons/icon_dining-room');
+}
+
+.icon--hallway
+{
+    background-image: resource('Icons/icon_hallway');
+}
+
+.icon--bedroom {
+    background-image: resource('Icons/icon_bedroom');
+}
+
+.icon--bathroom {
+    background-image: resource('Icons/icon_bathroom');
+}
+
+.icon--dynamic {
+    background-image: resource('Icons/icon_dynamic');
+}
+
+.icon--static {
+    background-image: resource('Icons/icon_static');
+}
+
+.icon--close {
+    background-image: resource('Icons/icon_close');
+}
+
+.icon--expand {
+    rotate: 180deg;
+    background-image: resource('Icons/icon_expand-less--white');
+}
+
+.icon--expand-less {
+    background-image: resource('Icons/icon_expand-less--white');
+}

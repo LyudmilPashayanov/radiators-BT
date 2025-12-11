@@ -1,0 +1,43 @@
+﻿:root {
+    --switcher-button-active-color: #269BDD;
+}
+
+.switcher-button {
+    width: 150px;
+    height: 100px;
+    margin: 10px;
+
+    border-radius: 5px;
+    background-color: var(--secondary-color);
+    align-items: center;
+    justify-content: center;
+}
+
+.switcher-button:hover,
+.switcher-button--enabled {
+    border-width: 2px;
+    border-color: var(--secondary-color);
+    background-color: var(--primary-color);
+}
+
+.switcher-button--enabled {
+    background-color: var(--switcher-button-active-color);
+}
+
+.switcher-button:hover .switcher-button__label,
+.switcher-button--enabled .switcher-button__label {
+    color: var(--secondary-color);
+}
+
+.switcher-button:hover .switcher-button__icon,
+.switcher-button--enabled .switcher-button__icon {
+    -unity-background-image-tint-color: var(--secondary-color);
+}
+
+.switcher-button__label {
+    font-size: 20px;
+}
+
+.switcher-button__icon {
+    -unity-background-image-tint-color: var(--text-color);
+}

@@ -1,0 +1,52 @@
+﻿.room-navigation__container {
+    padding: var(--gutter);
+    align-items: center;
+}
+
+.room-navigation__icon {
+    margin: 16px 10px;
+}
+
+.room-navigation__label {
+    flex-direction: row;
+    width: 250px;
+}
+
+.room-navigation__text {
+    color: #545454;
+    font-size: 18px;
+    -unity-text-align: middle-left;
+}
+
+.room-navigation__temperature-container {
+    width: 70px;
+    flex-grow: 1;
+    border-color: rgba(84, 84, 84, 0.40);
+    border-left-width: 1px;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.room-navigation__temperature-label {
+    color: var(--text-color);
+    -unity-text-outline-color: grey;
+    -unity-text-outline-width: 0.1;
+    font-size: 22px;
+}
+
+.room-navigation__button {
+    width: 320px;
+    height: 45px;
+    margin: 5px 0;
+    padding: 0;
+    border-radius: 5px;
+    flex-direction: row;
+    align-items: center;
+    background-color: var(--secondary-color);
+    align-self: center;
+}
+
+.room-navigation__button:hover {
+    background-color: var(--secondary-color--hover);
+}

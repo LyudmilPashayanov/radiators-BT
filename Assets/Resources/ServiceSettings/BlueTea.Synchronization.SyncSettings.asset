@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c6c1e2df80f9414290a6f502e912639, type: 3}
+  m_Name: BlueTea.Synchronization.SyncSettings
+  m_EditorClassIdentifier: 
+  ActionList:
+    EnabledActions:
+    - BlueTea.Core.Actions.PlayAudioAction
+    - BlueTea.Core.Actions.StopAudioAction
+    - BlueTea.Core.Actions.QuestionnaireAction
+    - BlueTea.Core.Actions.QuestionnaireDefaultResponseAction
+    - BlueTea.Core.Actions.QuestionnaireResponseAction
+    - BlueTea.Core.Actions.ShowDialogAction
+    - BlueTea.Core.Actions.SpeakAction
+    - CheckRoomTemperatureAction
+    - CheckRoomTemperatureResponseAction
+    - SetRadiatorPartOnRadiatorAction
+    - ClickOnRadiatorPartAction
+    - SetRadiatorVolumeFlowAction
+    - SetRoomTemperatureAction
+    - ShowTemperatureReadingClampAction
+    - EnableTemperatureLabelsAction
+    - OverviewModeAction
+    - UIToggleAction
+    - UIClickAction
+    - BlueTea.Core.Actions.ClickAction
+    - BlueTea.Core.Actions.ControlGameplayInputAction
+    - BlueTea.Core.Actions.HideInteractableAction
+    - BlueTea.Core.Actions.ShowInteractableAction
+    - BlueTea.Gameplay.Locations.Actions.DetectPlayerLocationAction
+    - BlueTea.Gameplay.Inspection.Actions.InspectInteractableAction
+    - BlueTea.Gameplay.Actions.SetDoorAction
+    - BlueTea.Gameplay.Actions.CheckDoorAction
+    - BlueTea.UI.Actions.ClickUIAction
+    - BlueTea.UI.Actions.ShowOrHideUIAction
+    - BlueTea.Core.Actions.CheckEventAction
+    - BlueTea.Core.Actions.ContinueAction
+    - BlueTea.Core.Actions.RemoveEventAction
+    - BlueTea.Core.Actions.EndLevelAction
+    - BlueTea.Core.Actions.TriggerEventAction
+    - BlueTea.Core.Actions.ApplyPenaltyAction
+    - BlueTea.Core.Actions.RestartAllTimersAction
+    - BlueTea.Core.Actions.RestartTimerAction
+    - BlueTea.Core.Actions.StartTimerAction
+    - BlueTea.Core.Actions.StopAllTimersAction
+    - BlueTea.Core.Actions.StopTimerAction
+    - BlueTea.Core.Actions.WaitForTimerToFinishAction
+    - BlueTea.Gameplay.Camera.Actions.MoveCameraAction
+    - HighlightRadiatorPartAction
+    - BlueTea.Highlight.Actions.HighlightAction
+    - BlueTea.Highlight.Actions.HologramAction
+    - SetInspectableObjectsClickStateAction
+    - ToggleGameplayInteractionAction

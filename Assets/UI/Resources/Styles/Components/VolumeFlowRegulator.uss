@@ -1,0 +1,17 @@
+.volume-flow-regular {
+    flex-grow: 1;
+    height: 80px;
+    width: 360px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+}
+
+.rotated-left {
+    rotate: -90deg;
+}
+
+.rotated-right {
+    rotate: -90deg;
+}

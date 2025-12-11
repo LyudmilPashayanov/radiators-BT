@@ -1,0 +1,12 @@
+﻿.room-indicator {
+    width: 360px;
+    height: 80px;
+    align-self: center;
+    justify-content: center;
+}
+
+.room-indicator__label {
+    color: var(--secondary-color);
+    font-size: 36px;
+    -unity-text-align: middle-center;
+}

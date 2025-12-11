@@ -1,0 +1,25 @@
+{
+  "ui": {
+    "dynamic_system": "Dynamic",
+    "exit_button": "Exit",
+    "floor_first_floor": "F1",
+    "floor_second_floor": "F2",
+    "floor_first_floor_full_name": "Ground Floor",
+    "floor_second_floor_full_name": "First Floor",
+    "floor_roof": "Roof",
+    "navigate_to": "Navigate to",
+    "overview_mode_button": "Overview",
+    "static_system": "Static"
+  },
+  "rooms": {
+    "adult_bedroom": "Master bedroom",
+    "bathroom": "Bathroom",
+    "child_bedroom": "Children's bedroom",
+    "dining_room": "Dining room",
+    "kitchen": "Kitchen",
+    "laundry_room": "Laundry room",
+    "living_room": "Living room",
+    "hallway": "Hallway",
+    "second_floor_hallway": "Hallway"
+  }
+}

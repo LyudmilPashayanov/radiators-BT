@@ -1,0 +1,17 @@
+﻿.element-container {
+    background-color: var(--primary-color);
+    border-width: 2px;
+    border-color: var(--secondary-color);
+    border-radius: 5px;
+}
+
+.element-container:enabled {
+    transition-property: opacity;
+    transition-duration: 250ms;
+}
+
+.element-container:disabled {
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 250ms;
+}

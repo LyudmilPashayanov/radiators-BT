@@ -1,0 +1,23 @@
+.switcher__button {
+    width: 128px;
+    height: 128px;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(255, 255, 255, 0);
+}
+
+.switcher__button > .icon--xlarge {
+    -unity-background-image-tint-color: var(--secondary-color);
+}
+
+.switcher__button > .icon--xlarge:hover {
+    -unity-background-image-tint-color: var(--secondary-color--dark);
+}
+
+.switcher__label {
+    font-size: 48px;
+    width: 50px;
+    -unity-text-align: middle-center;
+    color: var(--secondary-color);
+}

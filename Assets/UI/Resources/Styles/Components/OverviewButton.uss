@@ -1,0 +1,16 @@
+﻿.overview-button {
+    margin-bottom: var(--gutter);
+    padding-top: var(--gutter);
+    width: 120px;
+    height: 120px;
+    align-items: center;
+}
+
+.overview-button:hover {
+    background-color: var(--primary-color--hover);
+}
+
+.overview-button__label {
+    font-size: 18px;
+    color: var(--secondary-color);
+}

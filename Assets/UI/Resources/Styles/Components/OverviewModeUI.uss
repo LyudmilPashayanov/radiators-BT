@@ -1,0 +1,31 @@
+:root {
+    --primary-color: rgba(22, 87, 164, 0.8);
+    --primary-color--hover: rgba(2, 67, 144, 0.8);
+    --secondary-color: rgba(247, 250, 252, 0.95);
+    --secondary-color--dark: rgba(150, 150, 150, 0.95);
+    --secondary-color--hover: rgba(230, 233, 235, 0.95);
+    --text-color: #545454;
+    
+    --gutter: 20px;
+    --gutter--half: 10px;
+
+    -unity-font: url("/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
+}
+
+.room-navigation__heading {
+    width: 100%;
+    font-size: 20px;
+    color: var(--secondary-color);
+    -unity-text-align: middle-center;
+}
+
+
+.disabled {
+    visibility: hidden;
+    opacity: 0;
+}
+
+.enabled {
+    visibility: visible;
+    opacity: 1;
+}

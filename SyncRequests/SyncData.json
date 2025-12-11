@@ -1,0 +1,4850 @@
+{
+  "version": "1.0.0",
+  "interactables": [
+    {
+      "id": "f2b690ff-90ee-460c-8ed7-6990017fd71e",
+      "display_name": "Boiler",
+      "description": "The boiler",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "ac45dd71-a94a-4856-abaf-c985cef82217",
+      "display_name": "Boiler_Drain_Tap",
+      "description": "Boiler_Drain_Tap",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "9d6ab6d6-f5aa-4a37-b3cb-a6d9531ec67b",
+      "display_name": "Boiler_Expansion_Tank",
+      "description": "Boiler_Expansion_Tank",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "ae7cd057-c731-49cd-8e29-3b462d0bd2a7",
+      "display_name": "Boiler_Filling_Tap",
+      "description": "Boiler_Filling_Tap",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "012fac72-8ba0-4cfe-8d1a-0798147d7316",
+      "display_name": "Door_Bathroom",
+      "description": "Door Bathroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Gameplay.Doors.Tags.Door"
+      ]
+    },
+    {
+      "id": "cc2183f3-bff6-4d69-8a22-663325d3527e",
+      "display_name": "Door_Bedroom",
+      "description": "Door Bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Gameplay.Doors.Tags.Door",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "bfdb7172-6fb5-4e76-8db3-669b755556ec",
+      "display_name": "Door_Front_Door",
+      "description": "Front Door",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Gameplay.Doors.Tags.Door",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "4a551749-b209-4b72-8e1f-992b8fb38cff",
+      "display_name": "Door_Laundry_Room",
+      "description": "Door Laundry Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Gameplay.Doors.Tags.Door"
+      ]
+    },
+    {
+      "id": "7a19f2a7-eacf-4f28-b98f-dfdd6a423b33",
+      "display_name": "Door_Living_Room",
+      "description": "Door Living Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Gameplay.Doors.Tags.Door"
+      ]
+    },
+    {
+      "id": "20665570-2ff2-42b0-a575-e681c135905d",
+      "display_name": "Door_Master_Bedroom",
+      "description": "Door Master Bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Gameplay.Doors.Tags.Door",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "7405b66a-bd72-4914-932f-57d8dce0c21f",
+      "display_name": "Door_Toilet",
+      "description": "Toilet Door",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Gameplay.Doors.Tags.Door",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "70c84495-13d1-471e-9f8f-e00cd333429d",
+      "display_name": "DynamicValve(Inspect)",
+      "description": "DynamicValve(Inspect)",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh",
+        "BlueTea.WijTechniek.Tags.Radiator"
+      ]
+    },
+    {
+      "id": "33d5f096-0d71-4b90-9ce4-ecbcad8444e0",
+      "display_name": "DynamicValveKnob(Inspect)",
+      "description": "DynamicValveKnob(Inspect)",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh",
+        "BlueTea.WijTechniek.Tags.Radiator"
+      ]
+    },
+    {
+      "id": "faebf722-8921-4dda-8f73-9209811a8fa4",
+      "display_name": "FootValve(Inspect)",
+      "description": "FootValve(Inspect)",
+      "tags": [
+        "BlueTea.Core.Tags.Default"
+      ]
+    },
+    {
+      "id": "Level Progress Bar",
+      "display_name": "Level Progress Bar",
+      "description": "This UI element displays the player's progress through the current level.",
+      "tags": [
+        "BlueTea.Core.Tags.UI"
+      ]
+    },
+    {
+      "id": "Pause Button",
+      "display_name": "Pause Button",
+      "description": "Press this button to pause the game and return to the menu",
+      "tags": [
+        "BlueTea.Core.Tags.UI"
+      ]
+    },
+    {
+      "id": "23e52c56-4904-4b66-b926-22dca86ab3ea",
+      "display_name": "Radiator_Bathroom",
+      "description": "Radiator Bathroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "a24be9d7-2e58-4012-93e3-92e35804f97a",
+      "display_name": "Radiator_Bedroom",
+      "description": "Radiator Bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "ee23cff8-571b-4949-9574-c23fd821a0d3",
+      "display_name": "Radiator_Dining_Room",
+      "description": "Radiator Dining Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "79f2bb0a-073e-4615-8871-d626ba1bc31b",
+      "display_name": "Radiator_Hallway",
+      "description": "Radiator Hallway",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "8a563201-704a-4ffd-b308-c335042d97cb",
+      "display_name": "Radiator_Hallway_Floor_2",
+      "description": "Radiator Hallway Floor 2",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "6e44f355-a050-4ebb-9f67-39e0bddb52c8",
+      "display_name": "Radiator_Kitchen",
+      "description": "Radiator Kitchen",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "c902591d-ab8a-4ec1-ad3a-4ee71824379e",
+      "display_name": "Radiator_Laundry_Room",
+      "description": "Radiator Laundry Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "33b42b65-df98-4874-a80d-47ed913315a3",
+      "display_name": "Radiator_Living_Room",
+      "description": "Radiator Living Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "4a097211-5c6d-41c2-a5df-e44bd67b8d1b",
+      "display_name": "Radiator_Living_Room_Couch",
+      "description": "Radiator Living Room Couch",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "f9c7b9b8-beb3-4be9-bf87-033c6fbdfb42",
+      "display_name": "Radiator_Master_Bedroom",
+      "description": "Radiator Master Bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "Repeat Instruction Button",
+      "display_name": "Repeat Instruction Button",
+      "description": "Press this button to repeat the last played instruction that was marked as repeatable",
+      "tags": [
+        "BlueTea.Core.Tags.UI"
+      ]
+    },
+    {
+      "id": "7c750b04-35e3-40bf-a0a5-42fd6ca64afb",
+      "display_name": "Room_Bathroom",
+      "description": "Bathroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "9b8c3f99-f121-4a40-8483-41f4958a73e7",
+      "display_name": "Room_Bedroom",
+      "description": "Bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "4cb4f782-285e-4c4a-8c65-4b2882ebbaa8",
+      "display_name": "Room_Dining_Room",
+      "description": "Dining Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "4a92bb9e-ae90-4842-9efd-182dc66a7966",
+      "display_name": "Room_Hallway",
+      "description": "Hallway Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "f84f914c-6f1f-42a5-b83a-d2d74b9db514",
+      "display_name": "Room_Hallway_Floor_2",
+      "description": "Room Hallway Floor 2",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "ee1a2d84-02e0-401d-9121-5033c88b373f",
+      "display_name": "Room_Kitchen",
+      "description": "Room Kitchen",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "991573de-3f73-462f-baa7-a0935329f09f",
+      "display_name": "Room_Laundry_Room",
+      "description": "Room Laundry Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "d08159aa-a166-493b-a853-6589474de563",
+      "display_name": "Room_Living_Room",
+      "description": "Living Room",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "2e8b570c-4916-4c57-8946-ced4b9207b5c",
+      "display_name": "Room_Master_Bedroom",
+      "description": "Master bedroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Room",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "180900ff-7fc0-4082-a2be-27a566af7232",
+      "display_name": "Room_Restroom",
+      "description": "Restroom",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Gameplay.Locations.Tags.Location"
+      ]
+    },
+    {
+      "id": "Skip Instruction Button",
+      "display_name": "Skip Instruction Button",
+      "description": "Press this button to skip the played instruction",
+      "tags": [
+        "BlueTea.Core.Tags.UI"
+      ]
+    },
+    {
+      "id": "376a69a8-e426-4052-b03d-f55be789d78c",
+      "display_name": "StaticValve",
+      "description": "StaticValve(Inspect)",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "acd90c73-0a2c-4806-bd32-89bfd4320521",
+      "display_name": "StaticValveKnob",
+      "description": "StaticValveKnob",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.WijTechniek.Tags.Radiator",
+        "BlueTea.Core.Tags.Clickable",
+        "BlueTea.Core.Tags.Mesh"
+      ]
+    },
+    {
+      "id": "1204c3f0-8e3e-44b5-9726-36f4ea78a508",
+      "display_name": "Thermostat Correct",
+      "description": "Thermostat Correct",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    },
+    {
+      "id": "fec1a6b1-3a4b-4aba-931e-9a3425fe110e",
+      "display_name": "Thermostat InCorrect",
+      "description": "Thermostat InCorrect",
+      "tags": [
+        "BlueTea.Core.Tags.Default",
+        "BlueTea.Core.Tags.Clickable"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "action_category": "Interaction",
+      "type": "CheckRoomTemperatureAction",
+      "version": "0.1.0",
+      "description": "Check the temperature of rooms.",
+      "properties": [
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Room_Living_Room"
+          ],
+          "sorting": 0,
+          "description": "The target rooms.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Room"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Temperature",
+          "default_value": 15,
+          "sorting": 1,
+          "description": "Temperature of the room",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Tolerance",
+          "default_value": 1,
+          "sorting": 2,
+          "description": "How much can the room temperature deviate from the temperature to check for",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 3,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 4,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "CheckRoomTemperatureResponseAction",
+      "version": "0.1.0",
+      "description": "Response check the temperature of rooms.",
+      "properties": [
+        {
+          "name": "Correct",
+          "default_value": false,
+          "sorting": 0,
+          "description": "Should this finish on a correct or incorrect temperature",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ClickOnRadiatorPartAction",
+      "version": "0.1.0",
+      "description": "Waits for the user to click on specific radiator part for the selected radiator.",
+      "properties": [
+        {
+          "name": "Automate",
+          "default_value": false,
+          "sorting": 0,
+          "description": "Should this be performed without user input?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "AllOrAny",
+          "default_value": "All",
+          "sorting": 1,
+          "description": "If set to Any, action finishes when one object is clicked, otherwise wait for all objects to be clicked",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Any",
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 2,
+          "description": "The target radiator objects.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "RadiatorPartLocations",
+          "default_value": "All",
+          "sorting": 3,
+          "description": "Which radiator corners should be used?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "UpperLeft",
+                "UpperRight",
+                "LowerLeft",
+                "LowerRight"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 4,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 5,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Highlighting",
+      "type": "HighlightRadiatorPartAction",
+      "version": "0.1.0",
+      "description": "Highlights a specific radiator part",
+      "properties": [
+        {
+          "name": "State",
+          "default_value": "On",
+          "sorting": 0,
+          "description": "The state of the highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "On",
+                "Off",
+                "Blinking",
+                "BlinkingOnHover",
+                "OnOnHover"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Color",
+          "default_value": "#00FF00",
+          "sorting": 1,
+          "description": "The color of the highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "color"
+        },
+        {
+          "name": "BlinkFrequency",
+          "default_value": 1.5,
+          "sorting": 2,
+          "description": "How fast should the blink be in seconds state",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gt"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 3,
+          "description": "The target radiator objects.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "RadiatorPartLocations",
+          "default_value": "All",
+          "sorting": 4,
+          "description": "Which radiator corners should be used?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "UpperLeft",
+                "UpperRight",
+                "LowerLeft",
+                "LowerRight"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 5,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 6,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "SetRadiatorPartOnRadiatorAction",
+      "version": "0.1.0",
+      "description": "Sets a radiator part on a specified radiator.",
+      "properties": [
+        {
+          "name": "RadiatorPartToSet",
+          "default_value": "Radiator_Kitchen",
+          "sorting": 0,
+          "description": "Which radiator part should installed on the radiator?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "RadiatorToChange",
+          "default_value": "Radiator_Kitchen",
+          "sorting": 1,
+          "description": "Which radiator should the part be installed on?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "RadiatorPartInstallLocation",
+          "default_value": "UpperLeft",
+          "sorting": 2,
+          "description": "Which corner should the part be installed on?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "UpperLeft",
+                "UpperRight",
+                "LowerLeft",
+                "LowerRight"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 3,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 4,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "SetRadiatorVolumeFlowAction",
+      "version": "0.1.0",
+      "description": "Set the volume flow of the given radiator.",
+      "properties": [
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The target radiator objects.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "VolumeFlow",
+          "default_value": 5,
+          "sorting": 1,
+          "description": "Volume flow of the radiator",
+          "constraints": [
+            {
+              "min": 0.0,
+              "max": 10.0,
+              "parameters": {
+                "min": "0",
+                "max": "10"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "SetRoomTemperatureAction",
+      "version": "0.1.0",
+      "description": "Set the temperature of a room.(Only works with dynamic balancing)",
+      "properties": [
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Room_Living_Room"
+          ],
+          "sorting": 0,
+          "description": "The target rooms.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Room"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Temperature",
+          "default_value": 15,
+          "sorting": 1,
+          "description": "Temperature of the room",
+          "constraints": [
+            {
+              "min": 15.0,
+              "max": 25.0,
+              "parameters": {
+                "min": "15",
+                "max": "25"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ShowTemperatureReadingClampAction",
+      "version": "0.1.0",
+      "description": "Highlights a specific radiator part",
+      "properties": [
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The target radiator objects.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.WijTechniek.Tags.Radiator"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "EnableTemperatureLabelsAction",
+      "version": "0.1.0",
+      "description": "Enable or disable temperature labels in overview mode",
+      "properties": [
+        {
+          "name": "Enable",
+          "default_value": true,
+          "sorting": 0,
+          "description": "Should temperature labels be visible in overview mode?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "OverviewModeAction",
+      "version": "0.1.0",
+      "description": "Enable or disable the Overview mode",
+      "properties": [
+        {
+          "name": "Enable",
+          "default_value": true,
+          "sorting": 0,
+          "description": "Enable or disable the overview mode",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "type": "SetInspectableObjectsClickStateAction",
+      "version": "0.1.0",
+      "description": "Set the click state of world objects.",
+      "action_category": "Default",
+      "properties": [
+        {
+          "name": "TargetObjects",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The target objects.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Mesh"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Clickable",
+          "default_value": true,
+          "sorting": 1,
+          "description": "Set the clickable state of the selected inspectable objects. (note: When set to false the object can not be clicked)",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "type": "ToggleGameplayInteractionAction",
+      "version": "0.1.0",
+      "description": "Disable or enable game input by the user",
+      "action_category": "Default",
+      "properties": [
+        {
+          "name": "AllowGameInteraction",
+          "default_value": true,
+          "sorting": 0,
+          "description": "Should gameplay interactions work?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Scoring",
+      "type": "ApplyPenaltyAction",
+      "version": "0.1.0",
+      "description": "Gives the player a penalty. Penalty can not be greater than the max score of the step.",
+      "properties": [
+        {
+          "name": "Penalty",
+          "default_value": 0,
+          "sorting": 0,
+          "description": "Penalty for failing this action",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gt"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Level Flow",
+      "type": "CheckEventAction",
+      "version": "0.1.0",
+      "description": "This action checks if any or all listed events are triggered.",
+      "properties": [
+        {
+          "name": "Events",
+          "default_value": [],
+          "sorting": 0,
+          "description": "Write the name of the event(s) which will be checked.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string[]"
+        },
+        {
+          "name": "AnyOrAll",
+          "default_value": "Any",
+          "sorting": 1,
+          "description": "Choose if the game will check for all your events to exist, or for any one of them.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Any",
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ClickAction",
+      "version": "0.1.0",
+      "description": "Wait for the player to click on interactables",
+      "properties": [
+        {
+          "name": "Targets",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The interactables to click",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Clickable"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "ClickMode",
+          "default_value": "Any",
+          "sorting": 1,
+          "description": "Should the user click on any or all of the listed targets",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Any",
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Level Flow",
+      "type": "ContinueAction",
+      "version": "0.1.0",
+      "description": "This kills all other active sibling steps in the current linear step. It still completes all other actions left in the current non-linear step.",
+      "properties": [
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 0,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 1,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ControlGameplayInputAction",
+      "version": "0.1.0",
+      "description": "Enable/Disable all gameplay controls",
+      "properties": [
+        {
+          "name": "IsEnabled",
+          "default_value": false,
+          "sorting": 0,
+          "description": "Should the gameplay input be enabled or disabled",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Level Flow",
+      "type": "EndLevelAction",
+      "version": "0.1.0",
+      "description": "The EndLevelAction ends the level and shows the score gained by the user",
+      "properties": [
+        {
+          "name": "ForceFail",
+          "default_value": false,
+          "sorting": 0,
+          "description": "When checked this makes sure the user will fail the level no matter what",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "NoMissedOpportunitiesMessage",
+          "default_value": "",
+          "sorting": 1,
+          "description": "The message that will be displayed when the user has no missed opportunities",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "PassedFeedback",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Feedback that is given when the lesson is passed, leave empty when no feedback should be given",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "FailedFeedback",
+          "default_value": "",
+          "sorting": 3,
+          "description": "Feedback that is given when the lesson is failed, leave empty when no feedback should be given",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Title",
+          "default_value": "",
+          "sorting": 4,
+          "description": "Title on the dialog",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Content",
+          "default_value": "",
+          "sorting": 5,
+          "description": "Content of the dialog",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 6,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 7,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "HideInteractableAction",
+      "version": "0.1.0",
+      "description": "This action ensures that selected interactables will be hidden in the game",
+      "properties": [
+        {
+          "name": "Targets",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The interactables that will be hidden in the game",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Default"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Audio",
+      "type": "PlayAudioAction",
+      "version": "0.1.0",
+      "description": "Start an audio clip either in the world or from an interactable game object.",
+      "properties": [
+        {
+          "name": "Loop",
+          "default_value": false,
+          "sorting": 0,
+          "description": "If the audio should loop.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Volume",
+          "default_value": 100,
+          "sorting": 1,
+          "description": "How much should the volume dampen? 75 means you hear 75% of the volume you would normally hear.",
+          "constraints": [
+            {
+              "min": 0.0,
+              "max": 100.0,
+              "parameters": {
+                "min": "0",
+                "max": "100"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Channel",
+          "default_value": "World",
+          "sorting": 2,
+          "description": "Which Audio channel available in the project should be used to play this audio clip.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Master",
+                "Music",
+                "World",
+                "TTS",
+                "Target",
+                "Ambience"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "AudioClip",
+          "default_value": "",
+          "sorting": 3,
+          "description": "The audio sound played",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [
+            "audio/mpeg",
+            "audio/wav",
+            "audio/ogg"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "AudioName",
+          "default_value": "",
+          "sorting": 4,
+          "description": "The name of the audio file, this name is used as a reference to be able to stop the audio. Overrides the audio if the name is already used.",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "/^[a-z]*$/"
+              },
+              "rule": "regex"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Target",
+          "default_value": "None",
+          "sorting": 5,
+          "description": "The Interactable from where the audio is played",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "None"
+              ]
+            },
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Default"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "MaxDistance",
+          "default_value": 50.0,
+          "sorting": 6,
+          "description": "Maximum distance is the distance the volume is decreasing to in a linear line",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "MinDistance",
+          "default_value": 5.0,
+          "sorting": 7,
+          "description": "Minimal distance the volume is at 100% of the volume set in the volume property",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 8,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 9,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Instruction",
+      "type": "QuestionnaireAction",
+      "version": "0.1.0",
+      "description": "Shows a popup dialog with a question and answers.",
+      "properties": [
+        {
+          "name": "Title",
+          "default_value": "Questionnaire_",
+          "sorting": 0,
+          "description": "The questionnaire title this action refers to.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "QuestionText",
+          "default_value": "",
+          "sorting": 1,
+          "description": "The questionnaire text to show in the question field.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "QuestionMedia",
+          "default_value": "",
+          "sorting": 2,
+          "description": "The questionnaire image to show in the question field.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "MultipleAnswers",
+          "default_value": false,
+          "sorting": 3,
+          "description": "If you can choose multiple answers during the questionnaire or you can choose only one answer.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer1HideAnswerIngame",
+          "default_value": false,
+          "sorting": 4,
+          "description": "If answer number 1 should appear in the questionnaire.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer1Text",
+          "default_value": "",
+          "sorting": 5,
+          "description": "The text which appears in the answer number 1.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Answer1Media",
+          "default_value": "",
+          "sorting": 6,
+          "description": "The image which appears in answer number 1.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "Answer2HideAnswerIngame",
+          "default_value": false,
+          "sorting": 7,
+          "description": "If answer number 2 should appear in the questionnaire.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer2Text",
+          "default_value": "",
+          "sorting": 8,
+          "description": "The text which appears in the answer number 2.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Answer2Media",
+          "default_value": "",
+          "sorting": 9,
+          "description": "The image which appears in answer number 2.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "Answer3HideAnswerIngame",
+          "default_value": false,
+          "sorting": 10,
+          "description": "If answer number 3 should appear in the questionnaire.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer3Text",
+          "default_value": "",
+          "sorting": 11,
+          "description": "The text which appears in the answer number 3.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Answer3Media",
+          "default_value": "",
+          "sorting": 12,
+          "description": "The image which appears in answer number 3.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "Answer4HideAnswerIngame",
+          "default_value": false,
+          "sorting": 13,
+          "description": "If answer number 4 should appear in the questionnaire.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer4Text",
+          "default_value": "",
+          "sorting": 14,
+          "description": "The text which appears in the answer number 4.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Answer4Media",
+          "default_value": "",
+          "sorting": 15,
+          "description": "The image which appears in answer number 4.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg",
+            "image/bmp",
+            "image/gif"
+          ],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 16,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 17,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Instruction",
+      "type": "QuestionnaireDefaultResponseAction",
+      "version": "0.1.0",
+      "description": "Handles the default response of a questionnaire.",
+      "properties": [
+        {
+          "name": "QuestionnaireTitle",
+          "default_value": "Questionnaire_",
+          "sorting": 0,
+          "description": "The questionnaire title this response action refers to.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Instruction",
+      "type": "QuestionnaireResponseAction",
+      "version": "0.1.0",
+      "description": "Handles specific response of a questionnaire.",
+      "properties": [
+        {
+          "name": "QuestionnaireTitle",
+          "default_value": "Questionnaire_",
+          "sorting": 0,
+          "description": "The questionnaire title this response action refers to.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Answer1Selected",
+          "default_value": false,
+          "sorting": 1,
+          "description": "If answer number 1 should have been selected in the questionnaire, in order to run this response action.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer2Selected",
+          "default_value": false,
+          "sorting": 2,
+          "description": "If answer number 2 should have been selected in the questionnaire, in order to run this response action.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer3Selected",
+          "default_value": false,
+          "sorting": 3,
+          "description": "If answer number 3 should have been selected in the questionnaire, in order to run this response action.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Answer4Selected",
+          "default_value": false,
+          "sorting": 4,
+          "description": "If answer number 4 should have been selected in the questionnaire, in order to run this response action.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 5,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 6,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Level Flow",
+      "type": "RemoveEventAction",
+      "version": "0.1.0",
+      "description": "This action removes the listed events from the triggered events list.",
+      "properties": [
+        {
+          "name": "Events",
+          "default_value": [],
+          "sorting": 0,
+          "description": "Write the name of the event(s) which will be removed.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "RestartAllTimersAction",
+      "version": "0.1.0",
+      "description": "This action will restart all currently active timers",
+      "properties": [
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 0,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 1,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "RestartTimerAction",
+      "version": "0.1.0",
+      "description": "Restarts a timer with a specified name.",
+      "properties": [
+        {
+          "name": "TimerName",
+          "default_value": "TimerName",
+          "sorting": 0,
+          "description": "The name of the timer that is going to be used.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Instruction",
+      "type": "ShowDialogAction",
+      "version": "0.1.0",
+      "description": "A popup window, which gives information and/or instructions in form of video/image/text.",
+      "properties": [
+        {
+          "name": "DialogTitle",
+          "default_value": "",
+          "sorting": 0,
+          "description": "The title, which will appear on the of the dialog.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "DialogDescription",
+          "default_value": "",
+          "sorting": 1,
+          "description": "The description, which will appear in the dialog.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "text"
+        },
+        {
+          "name": "DialogSubtitle",
+          "default_value": "",
+          "sorting": 2,
+          "description": "The subtitles, which will appear in the dialog.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "text"
+        },
+        {
+          "name": "Media",
+          "default_value": "",
+          "sorting": 3,
+          "description": "The Media which will appear in the dialog. Could be Image, Video or empty, which will result in only the Title, Subtitle and Description being shown.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [
+            "image/png",
+            "image/jpeg",
+            "video/mp4",
+            "video/x-msvideo",
+            "video/ogg"
+          ],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "AutoCloseTimer",
+          "default_value": 0.0,
+          "sorting": 4,
+          "description": "If this number is more than 0, the dialog will close after that many seconds.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 5,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 6,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ShowInteractableAction",
+      "version": "0.1.0",
+      "description": "This action ensures that selected interactables will be shown in the game",
+      "properties": [
+        {
+          "name": "Targets",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The interactables that will be shown in the game",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Default"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Instruction",
+      "type": "SpeakAction",
+      "version": "0.1.0",
+      "description": "Lets the user listen and read instructions and comments from the game.",
+      "properties": [
+        {
+          "name": "TextToSpeech",
+          "default_value": "<speak></speak>",
+          "sorting": 0,
+          "description": "The punctuated text to speech text.",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "/^(<speak>.*<\\/speak>)$/m"
+              },
+              "rule": "regex"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [
+            {
+              "name": "TextToSpeechAudio",
+              "purpose": "audio"
+            },
+            {
+              "name": "SelectedVoice",
+              "purpose": "game_character"
+            }
+          ],
+          "type": "ssml"
+        },
+        {
+          "name": "TextToSpeechAudio",
+          "default_value": "",
+          "sorting": 1,
+          "description": "The TTS audio file",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [
+            "audio/mpeg"
+          ],
+          "is_translatable": true,
+          "choices": [],
+          "siblings": [],
+          "type": "media"
+        },
+        {
+          "name": "SelectedVoice",
+          "default_value": "",
+          "sorting": 2,
+          "description": "The TTS audio voice.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "game_character"
+        },
+        {
+          "name": "Repeatable",
+          "default_value": false,
+          "sorting": 3,
+          "description": "If the TTS can be repeated by the user.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "InstantComplete",
+          "default_value": false,
+          "sorting": 4,
+          "description": "If true the TTS action will be listened normally, but it will not wait for it to end and immediately call its Finished event and continue on to the next action.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 5,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 6,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "StartTimerAction",
+      "version": "0.1.0",
+      "description": "This action starts a timer with the specified duration in seconds",
+      "properties": [
+        {
+          "name": "TimerDuration",
+          "default_value": 60,
+          "sorting": 0,
+          "description": "The duration of the timer that should be created. Format is in seconds",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "RunInBackground",
+          "default_value": false,
+          "sorting": 1,
+          "description": "Should this timer run in the background?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "ShowInUI",
+          "default_value": false,
+          "sorting": 2,
+          "description": "Should this timer be visible on the screen?",
+          "constraints": [],
+          "property_group": "UI",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "TimerName",
+          "default_value": "TimerName",
+          "sorting": 3,
+          "description": "The name of the timer that is going to be used.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 4,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 5,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "StopAllTimersAction",
+      "version": "0.1.0",
+      "description": "This action will stop all currently active timers",
+      "properties": [
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 0,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 1,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Audio",
+      "type": "StopAudioAction",
+      "version": "0.1.0",
+      "description": "Stops an audio clip which was already started from the PlayAudioAction.",
+      "properties": [
+        {
+          "name": "AudioName",
+          "default_value": "",
+          "sorting": 0,
+          "description": "The name as which the audio file is saved, this name is also used to stop the audio. Overrides if the name is already used.",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "/^[a-z]*$/"
+              },
+              "rule": "regex"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "StopTimerAction",
+      "version": "0.1.0",
+      "description": "Stop a timer with a specified name.",
+      "properties": [
+        {
+          "name": "TimerName",
+          "default_value": "TimerName",
+          "sorting": 0,
+          "description": "The name of the timer that is going to be used.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Level Flow",
+      "type": "TriggerEventAction",
+      "version": "0.1.0",
+      "description": "This actions trigger events.",
+      "properties": [
+        {
+          "name": "Events",
+          "default_value": [],
+          "sorting": 0,
+          "description": "Write the name of the event(s) which will be triggered.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Timers",
+      "type": "WaitForTimerToFinishAction",
+      "version": "0.1.0",
+      "description": "This action will wait for a specific named timer to finish.",
+      "properties": [
+        {
+          "name": "TimerName",
+          "default_value": "TimerName",
+          "sorting": 0,
+          "description": "The name of the timer that is going to be used.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": true,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 1,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 2,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "DetectPlayerLocationAction",
+      "version": "0.1.0",
+      "description": "Waits for the player to enter, be inside or exit a given location",
+      "properties": [
+        {
+          "name": "Target",
+          "default_value": "Room_Living_Room",
+          "sorting": 0,
+          "description": "The location to use",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Gameplay.Locations.Tags.Location"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "ExecuteOn",
+          "default_value": "Enter",
+          "sorting": 1,
+          "description": "Should the action finish when the player enters, stays inside or exits the location?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Enter",
+                "Stay",
+                "Exit"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "InspectInteractableAction",
+      "version": "0.1.0",
+      "description": "Allow the user to inspect the selected interactable. The interactable can be rotated.",
+      "properties": [
+        {
+          "name": "Target",
+          "default_value": "Radiator_Kitchen",
+          "sorting": 0,
+          "description": "The target interactable.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Mesh"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "CloneWorldObject",
+          "default_value": false,
+          "sorting": 1,
+          "description": "Should we clone the interactable? If disabled the interactable will be moved.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Scale",
+          "default_value": 1,
+          "sorting": 2,
+          "description": "Item scale.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "ItemDistance",
+          "default_value": 1,
+          "sorting": 3,
+          "description": "The distance between the player and the item.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "FinishImmediately",
+          "default_value": false,
+          "sorting": 4,
+          "description": "When should the action finished been triggered?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "IsClickable",
+          "default_value": false,
+          "sorting": 5,
+          "description": "Should the inspected object be clickable during inspection?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 6,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 7,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "CheckDoorAction",
+      "version": "0.1.0",
+      "description": "Check the state of the specified door(s)",
+      "properties": [
+        {
+          "name": "Doors",
+          "default_value": [
+            "Door_Living_Room"
+          ],
+          "sorting": 0,
+          "description": "The door(s) to check the state of.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Gameplay.Doors.Tags.Door"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "ExpectedState",
+          "default_value": "OpenAndUnlock",
+          "sorting": 1,
+          "description": "The state that the selected door(s) should be in.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "OpenAndUnlock",
+                "OpenAndLock",
+                "CloseAndUnlock",
+                "CloseAndLock"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "SetDoorAction",
+      "version": "0.1.0",
+      "description": "Set the state of the selected door.",
+      "properties": [
+        {
+          "name": "Doors",
+          "default_value": [
+            "Door_Living_Room"
+          ],
+          "sorting": 0,
+          "description": "The door to change the state of.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Gameplay.Doors.Tags.Door"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "State",
+          "default_value": "OpenAndUnlock",
+          "sorting": 1,
+          "description": "The new state of the door.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "OpenAndUnlock",
+                "OpenAndLock",
+                "CloseAndUnlock",
+                "CloseAndLock"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Camera",
+      "type": "MoveCameraAction",
+      "version": "0.1.0",
+      "description": "Force the camera to a selected location.",
+      "properties": [
+        {
+          "name": "Target",
+          "default_value": "Radiator_Kitchen",
+          "sorting": 0,
+          "description": "The target to look at.",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Default"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable"
+        },
+        {
+          "name": "CameraMode",
+          "default_value": "Static",
+          "sorting": 1,
+          "description": "Should the camera be able to orbit around the object, or be static?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Static",
+                "Orbit"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "ZoomDistance",
+          "default_value": 200,
+          "sorting": 2,
+          "description": "What should the offset to the object be, when the action is ran, in centimeters?",
+          "constraints": [
+            {
+              "min": 10.0,
+              "max": 500.0,
+              "parameters": {
+                "min": "10",
+                "max": "500"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "ZoomLimitNear",
+          "default_value": 50,
+          "sorting": 3,
+          "description": "What should the closest be the camera can get to the object, in centimeters?",
+          "constraints": [
+            {
+              "min": 10.0,
+              "max": 500.0,
+              "parameters": {
+                "min": "10",
+                "max": "500"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "ZoomLimitFar",
+          "default_value": 300,
+          "sorting": 4,
+          "description": "What should the closest be the camera can get to the object, in centimeters?",
+          "constraints": [
+            {
+              "min": 10.0,
+              "max": 500.0,
+              "parameters": {
+                "min": "10",
+                "max": "500"
+              },
+              "rule": "between"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "EnableAngle",
+          "default_value": true,
+          "sorting": 5,
+          "description": "Should the camera be set to the camera angle?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 6,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 7,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Highlighting",
+      "type": "HighlightAction",
+      "version": "0.1.0",
+      "description": "Highlights a list of interactables",
+      "properties": [
+        {
+          "name": "Targets",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 0,
+          "description": "The interactables to highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Mesh"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "HighlightColor",
+          "default_value": "#00FF00",
+          "sorting": 1,
+          "description": "The color of the highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "color"
+        },
+        {
+          "name": "State",
+          "default_value": "On",
+          "sorting": 2,
+          "description": "The state of the highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "On",
+                "Off",
+                "Blinking",
+                "BlinkingOnHover",
+                "OnOnHover"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "BlinkFrequency",
+          "default_value": 1.5,
+          "sorting": 3,
+          "description": "How fast should the blink be in seconds state",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gt"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 4,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 5,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Highlighting",
+      "type": "HologramAction",
+      "version": "0.1.0",
+      "description": "Hologram a list of interactables",
+      "properties": [
+        {
+          "name": "State",
+          "default_value": "On",
+          "sorting": 0,
+          "description": "The state of the hologram",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "On",
+                "Off"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Targets",
+          "default_value": [
+            "Radiator_Kitchen"
+          ],
+          "sorting": 1,
+          "description": "The interactables to highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.Mesh"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "HologramColor",
+          "default_value": "#00FF00",
+          "sorting": 2,
+          "description": "The color of the highlight",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "color"
+        },
+        {
+          "name": "HologramOpacity",
+          "default_value": 50,
+          "sorting": 3,
+          "description": "Adjusts the visibility of the hologram, with opacity ranging from 0% (completely transparent) to 100% (fully opaque).",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "integer"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 4,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 5,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ClickUIAction",
+      "version": "0.1.0",
+      "description": "Wait for the player to click on UI interactables",
+      "properties": [
+        {
+          "name": "ClickMode",
+          "default_value": "Any",
+          "sorting": 0,
+          "description": "Should the user click on any or all of the listed targets",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "string",
+              "values": [
+                "Any",
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Targets",
+          "default_value": [
+            "Repeat Instruction Button"
+          ],
+          "sorting": 1,
+          "description": "The interactables to click",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.UI"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "action_category": "Interaction",
+      "type": "ShowOrHideUIAction",
+      "version": "0.1.0",
+      "description": "Shows or hide the selected UI element",
+      "properties": [
+        {
+          "name": "Visible",
+          "default_value": true,
+          "sorting": 0,
+          "description": "Should the selected targets be visible?",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "boolean"
+        },
+        {
+          "name": "Targets",
+          "default_value": [
+            "Repeat Instruction Button"
+          ],
+          "sorting": 1,
+          "description": "The interactables to click",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [
+            {
+              "type": "tag",
+              "values": [
+                "BlueTea.Core.Tags.UI"
+              ]
+            },
+            {
+              "type": "string",
+              "values": [
+                "All"
+              ]
+            }
+          ],
+          "siblings": [],
+          "type": "interactable[]"
+        },
+        {
+          "name": "Id",
+          "default_value": "",
+          "sorting": 2,
+          "description": "Used for linking lessons",
+          "constraints": [],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": true,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "string"
+        },
+        {
+          "name": "Delay",
+          "default_value": 0.0,
+          "sorting": 3,
+          "description": "Delay before the action will execute",
+          "constraints": [
+            {
+              "parameters": {
+                "value": "0"
+              },
+              "rule": "gte"
+            }
+          ],
+          "property_group": "Default",
+          "is_required": false,
+          "is_hidden": false,
+          "mime_types": [],
+          "is_translatable": false,
+          "choices": [],
+          "siblings": [],
+          "type": "float"
+        }
+      ]
+    }
+  ],
+  "action_property_groups": [
+    {
+      "sorting": 0,
+      "name": "Default",
+      "collapsed": true
+    },
+    {
+      "sorting": 0,
+      "name": "UI",
+      "collapsed": true
+    }
+  ],
+  "action_categories": [
+    {
+      "name": "Audio",
+      "description": "This category includes actions that will control audio (play/stop) in the game",
+      "icon": "volume-high"
+    },
+    {
+      "name": "Instruction",
+      "description": "This category includes actions that will instruct the player. Think of Text To Speech (TTS).",
+      "icon": "info"
+    },
+    {
+      "name": "Interaction",
+      "description": "This category includes actions that need input or response from the player. Think of it as tasks where you have to do something, like clicking a button or typing in information",
+      "icon": "computer-mouse"
+    },
+    {
+      "name": "Level Flow",
+      "description": "This category exist with actions that controls the flow of your level.",
+      "icon": "arrow-right"
+    },
+    {
+      "name": "Scoring",
+      "description": "This category exist with actions that controls level scoring.",
+      "icon": "list-check"
+    },
+    {
+      "name": "Timers",
+      "description": "This category includes actions that make use of timers",
+      "icon": "clock"
+    },
+    {
+      "name": "Camera",
+      "description": "Category for actions related to Camera controls and movement",
+      "icon": "video"
+    },
+    {
+      "name": "Lighting",
+      "description": "Category for actions related to Light controls",
+      "icon": "lightbulb"
+    },
+    {
+      "name": "Highlighting",
+      "description": "This category includes actions that can highlight/hologram interactable objects.",
+      "icon": "highlighter"
+    },
+    {
+      "name": "Default",
+      "description": "Default category for actions",
+      "icon": "circle"
+    }
+  ]
+}

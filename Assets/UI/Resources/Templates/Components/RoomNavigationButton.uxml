@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="../../Styles/Components/RoomNavigation.uss" />
+    
+    <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" class="room-navigation__button">
+        
+        
+        <ui:VisualElement class="room-navigation__label">
+            <ui:VisualElement class="room-navigation__icon">
+                <ui:VisualElement name="RoomIcon" class="" />
+            </ui:VisualElement>
+
+            <ui:Label tabindex="-1" text="Living room" parse-escape-sequences="true" display-tooltip-when-elided="true" name="RoomLabel" class="room-navigation__text" />
+        </ui:VisualElement>
+        
+        <ui:VisualElement name="TemperatureContainer" class="room-navigation__temperature-container">
+            <ui:Label tabindex="-1" text="20°C" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TemperatureLabel" class="room-navigation__temperature-label" />
+        </ui:VisualElement>
+        
+    </ui:Button>
+</ui:UXML>

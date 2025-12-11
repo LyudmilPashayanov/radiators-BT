@@ -1,0 +1,72 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <!-- TODO build helper to load all USS files -->
+    <Style src="../../Styles/OverviewModeUIStyle.uss" />
+    <Style src="../../Styles/Icons.uss" />
+
+    <Style src="../../Styles/Components/ElementContainer.uss" />
+    <Style src="../../Styles/Components/RoomNavigation.uss" />
+    <Style src="../../Styles/Components/RoomIndicator.uss" />
+    <Style src="../../Styles/Components/OverviewButton.uss" />
+    <Style src="../../Styles/Components/FloorSwitcher.uss" />
+    <Style src="../../Styles/Components/SystemSwitcher.uss" />
+    <Style src="../../Styles/Components/Switcher.uss" />
+
+    <ui:VisualElement name="OverviewModeDivider1">
+        <ui:VisualElement name="CurrentRoomContainer" class="element-container room-indicator">
+            <ui:Label tabindex="-1" text="[[rooms.living_room]]" parse-escape-sequences="true"
+                      display-tooltip-when-elided="true" name="CurrentRoomLabel" class="room-indicator__label" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="OverviewModeDivider3" style="flex-direction:row">
+            <ui:VisualElement style="width:360px">
+                <SystemSwitcher name="SystemSwitcher" />
+                <ui:VisualElement name="RoomNavigationContainer" class="element-container room-navigation__container">
+                    <ui:Label text="[[ui.floor_second_floor_full_name]]" class="room-navigation__heading" />
+                    <RoomNavigationButton icon="icon icon--bedroom" room-type="AdultBedRoom" name="AdultBedRoomNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--hallway" room-type="SecondFloorHallway" name="FirstFloorHallwayNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--bedroom" room-type="LaundryRoom" name="LaundryRoomNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--bedroom" room-type="ChildBedRoom" name="ChildBedRoomNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--bathroom" room-type="BathRoom" name="BathRoomNavigationButton" />
+
+                    <ui:Label text="[[ui.floor_first_floor_full_name]]" class="room-navigation__heading" />
+                    <RoomNavigationButton icon="icon icon--living-room" name="LivingRoomNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--hallway" room-type="Hallway" name="GroundFloorHallwayNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--dining-room" room-type="DiningRoom" name="DiningRoomNavigationButton" />
+                    <RoomNavigationButton icon="icon icon--kitchen" room-type="Kitchen" name="KitchenNavigationButton" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            
+            <ui:VisualElement name="OverviewModeDivider2" class="flex-grow"/>
+
+            <ui:VisualElement>
+                <ui:VisualElement name="FloorSwitchContainer" class="element-container floor-switcher">
+                    <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" name="FloorUpButton"
+                               class="switcher__button">
+                        <ui:VisualElement name="FloorUpButtonIcon" class="icon--xlarge icon--expand-less" />
+                    </ui:Button>
+
+                    <ui:Label tabindex="-1" text="[[ui.floor_second_floor]]" parse-escape-sequences="true" display-tooltip-when-elided="true" name="CurrentFloorLabel" class="switcher__label" />
+
+                    <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" name="FloorDownButton" class="switcher__button">
+                        <ui:VisualElement name="FloorDownButtonIcon" class="icon--xlarge icon--expand" />
+                    </ui:Button>
+                </ui:VisualElement>
+                
+                <ui:Button name="ExitOverviewModeButton" class="element-container overview-button">
+                    <ui:VisualElement name="ExitOverviewModeIcon" class="icon--large icon--close" />
+                    <ui:Label tabindex="-1" text="[[ui.exit_button]]" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ExitOverviewModeLabel" class="overview-button__label" />
+                </ui:Button>
+
+                <ui:Button name="ToggleOverviewModeButton" class="element-container overview-button">
+                    <ui:VisualElement name="ToggleOverviewModeIcon" class="icon--large icon--overview" />
+                    <ui:Label tabindex="-1" text="[[ui.overview_mode_button]]" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ToggleOverviewModeLabel" class="overview-button__label" />
+                </ui:Button>
+            </ui:VisualElement>
+            
+        </ui:VisualElement>
+
+        <VolumeFlowRegulator name="VolumeFlowRegulator" />
+
+    </ui:VisualElement>
+
+</ui:UXML>

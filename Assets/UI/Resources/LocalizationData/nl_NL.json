@@ -1,0 +1,25 @@
+{
+  "ui": {
+    "dynamic_system": "Dynamisch",
+    "exit_button": "Verlaten",
+    "floor_first_floor": "BG",
+    "floor_second_floor": "V1",
+    "floor_first_floor_full_name": "Begane Grond",
+    "floor_second_floor_full_name": "Eerste Verdieping",
+    "floor_roof": "Dak",
+    "navigate_to": "Navigeer naar",
+    "overview_mode_button": "Overzicht",
+    "static_system": "Statisch"
+  },
+  "rooms": {
+    "adult_bedroom": "Hoofdslaapkamer",
+    "bathroom": "Badkamer",
+    "child_bedroom": "Kinderslaapkamer",
+    "dining_room": "Eetkamer",
+    "kitchen": "Keuken",
+    "laundry_room": "Wasruimte",
+    "living_room": "Woonkamer",
+    "hallway": "Gang",
+    "second_floor_hallway": "Gang"
+  }
+}

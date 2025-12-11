@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63919d8da69bddd45a17ee8cc6091ae7, type: 3}
+  m_Name: Custom Settings
+  m_EditorClassIdentifier: 
+  SettingItemLinks:
+  - SettingItem: {fileID: 11400000, guid: 9a903e7ffcfdb05479bb106cb8fc7992, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: f315ce230f3938c4ab9ef29f7602350d, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 460b42e1e430ae742a7d0078aa11f39a, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: de93fd39820c0d049b00d0e77ca79cb9, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 1d7e64864d29a6649845566dcf31f5fe, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: 4ba7788376173f64fbc2a346fff4bc7d, type: 2}
+    FoldedOut: 0
+  - SettingItem: {fileID: 11400000, guid: a316ef121f55c684dbfd4beadbcebee7, type: 2}
+    FoldedOut: 1

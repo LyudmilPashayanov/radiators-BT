@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26f28dbdc7c7474eadeed56393932564, type: 3}
+  m_Name: BlueTea.UI.Settings.UiSettings
+  m_EditorClassIdentifier: 
+  SceneViewPairs:
+  - SceneName: Menu
+    DefaultView: {fileID: 9197481963319205126, guid: 2d652810ebf04397a12ad224d5c69f04,
+      type: 3}
+  - SceneName: InGame
+    DefaultView: {fileID: 9197481963319205126, guid: ef14692a95f848848954966131045ae2,
+      type: 3}
+  PassedAudioClip: {fileID: 0}
+  FailedAudioClip: {fileID: 0}

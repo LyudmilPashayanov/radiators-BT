@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="../../Styles/Components/VolumeFlowRegulator.uss" />
+    <Style src="../../Styles/Components/Switcher.uss" />
+
+    <ui:VisualElement name="VolumeFlowRegulator" class="element-container volume-flow-regular">
+        <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" name="VolumeFlowDownButton" class="switcher__button rotated-left">
+            <ui:VisualElement image="{{user.profilePicture}}" name="FloorUpButtonIcon" class="icon--xlarge icon--expand-less" />
+        </ui:Button>
+
+        <ui:Label tabindex="-1" text="5" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ValueLabel" class="switcher__label"/>
+
+        <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" name="VolumeFlowUpButton" class="switcher__button rotated-right">
+            <ui:VisualElement name="FloorDownButtonIcon" class="icon--xlarge icon--expand" />
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

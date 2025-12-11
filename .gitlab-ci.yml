@@ -1,0 +1,36 @@
+variables:
+  ## Generic ##
+  PROJECT_NAME: Wij_Techniek
+  BUILD_NAME: Wij_Techniek
+  COMPANY_NAME: 'Wij Techniek'
+  PROJECT_SAVEDIRECTORY: 'Wij_Techniek'
+  DATA_FOLDER: 'Wij_Techniek'
+  UNITY_VERSION: '2022.3.8f1'
+
+  ## Setup ##
+  PROJECT_SETUP_ID: CEE2011A-66EF-4BC4-9B62-DDBBB4A5DBD0
+  TARGET: BTVS
+  PROTOCOL: virtualstudio-wij-techniek
+  BTVS_INSTANCES: 1
+
+  #UNITY CLOUD ##
+  UNITY_API_TOKEN: b7aa5ada57a711c5770c1e3910aac48d
+  UNITY_PROJECT_ID: b3a17e14-1fdc-4a10-bf3f-5db6b46c938e
+  
+  ## Publish ##
+  API_URLS: https://wijtechniek-api.virtualstudio.nl
+  TRAINING_IDS: f541ab1c-46d9-11ec-93e2-0a5e0cfdd720
+
+  ## Enabled Platforms
+  NIGHTLY_WINDOWS: 1
+  MASTER_WINDOWS: 1
+  SETUP_ENABLED: 1
+
+  ## CI Settings ##
+  CI_BRANCH: &ci_branch master ## '&ci_branch' MUST be left as is, only change the branchname!
+
+## DON'T EDIT FROM HERE ON! ##
+include:
+  project: 'UnityBuildingBlocks/ci'
+  ref: *ci_branch
+  file: '/Scripts/Yml/gitlab-ci-main.yml'

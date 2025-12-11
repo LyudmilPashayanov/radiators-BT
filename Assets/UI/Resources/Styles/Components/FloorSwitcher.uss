@@ -1,0 +1,7 @@
+﻿.floor-switcher {
+    width: 120px;
+    height: 340px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--gutter);
+}

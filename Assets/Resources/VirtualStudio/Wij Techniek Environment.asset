@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 898799ef6f73473c9e4b935e20ef0f4c, type: 3}
+  m_Name: Wij Techniek Environment
+  m_EditorClassIdentifier: 
+  testProperties:
+    BaseUrl: https://wijtechniek-api.test.virtualstudio.nl
+    ForgotPasswordUrlExtension: /forgotpassword
+    OauthClient:
+      ClientId: a0dadc002083891c02e1518baecc314d
+      ClientSecret: 8686e91785f7afaf5ca4b6838570d6d69e457a03bb0beefd73bde33f3dbfd0c3af22ba5cc480ed63d9c0c81e683c6616f60448516464e7ba77915a83fc286325
+      TrainingId: f541ab1c-46d9-11ec-93e2-0a5e0cfdd720
+  liveProperties:
+    BaseUrl: https://wijtechniek-api.virtualstudio.nl
+    ForgotPasswordUrlExtension: /forgotpassword
+    OauthClient:
+      ClientId: a0dadc002083891c02e1518baecc314d
+      ClientSecret: 8686e91785f7afaf5ca4b6838570d6d69e457a03bb0beefd73bde33f3dbfd0c3af22ba5cc480ed63d9c0c81e683c6616f60448516464e7ba77915a83fc286325
+      TrainingId: f541ab1c-46d9-11ec-93e2-0a5e0cfdd720
+  virtualStudioVersion:
+    Major: 0
+    Minor: 15
+    Patch: 0
